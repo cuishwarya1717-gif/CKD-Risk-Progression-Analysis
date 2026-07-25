@@ -1,0 +1,15 @@
+# Python files
+__pycache__/
+*.pyc
+
+# Jupyter Notebook temporary files
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# Raw healthcare dataset
+dataset/Raw/*.csv
+
+# Temporary Power BI files
+*.pbix~
